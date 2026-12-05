@@ -1,0 +1,215 @@
+:root {
+  --auth-emerald: #0b3d2e;
+  --auth-emerald-dark: #062d23;
+  --auth-gold: #dfba73;
+  --auth-cream: #f9f6f0;
+  --auth-ink: #242420;
+  --auth-muted: rgba(36, 36, 32, 0.68);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.signup-page {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  color: var(--auth-ink);
+  background:
+    linear-gradient(120deg, rgba(6, 45, 35, 0.7), rgba(6, 45, 35, 0.2)),
+    url("Clothes Store/images/ChatGPT Image Jun 18, 2026, 10_14_22 PM.png") center/cover no-repeat;
+}
+
+.auth-shell {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 18px;
+}
+
+.card {
+  width: min(100%, 500px);
+  background: rgba(250, 246, 240, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 8px;
+  padding: 44px 40px 36px;
+  box-shadow: 0 28px 70px rgba(6, 45, 35, 0.34);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+h1 {
+  margin: 0 0 10px;
+  color: var(--auth-ink);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 6vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.05;
+  text-align: center;
+}
+
+.subtitle {
+  max-width: 360px;
+  margin: 0 auto 30px;
+  color: var(--auth-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--auth-ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  color: var(--auth-ink);
+  font: inherit;
+  font-size: 0.92rem;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(11, 61, 46, 0.22);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(11, 61, 46, 0.72);
+  box-shadow: 0 0 0 4px rgba(11, 61, 46, 0.1);
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  border: 1.5px solid rgba(11, 61, 46, 0.36);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.72);
+  cursor: pointer;
+  position: relative;
+}
+
+input[type="checkbox"]:checked {
+  background: var(--auth-emerald);
+  border-color: var(--auth-emerald);
+}
+
+input[type="checkbox"]:checked::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 5px;
+  height: 9px;
+  border: 1.5px solid #fff;
+  border-top: none;
+  border-left: none;
+  transform: rotate(45deg);
+}
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 2px 0 26px;
+}
+
+.terms label {
+  margin: 0;
+  color: var(--auth-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.terms a {
+  color: var(--auth-emerald);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.terms a:hover,
+.auth-switch a:hover {
+  color: var(--auth-gold);
+}
+
+.btn-submit {
+  width: 100%;
+  min-height: 48px;
+  padding: 14px 18px;
+  color: var(--auth-cream);
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: var(--auth-emerald);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit:hover {
+  background: var(--auth-emerald-dark);
+  box-shadow: 0 12px 24px rgba(6, 45, 35, 0.22);
+  transform: translateY(-1px);
+}
+
+.auth-switch {
+  margin: 22px 0 0;
+  color: var(--auth-muted);
+  font-size: 0.86rem;
+  text-align: center;
+}
+
+.auth-switch a {
+  color: var(--auth-emerald);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 560px) {
+  .auth-shell {
+    padding: 24px 14px;
+  }
+
+  .card {
+    padding: 34px 22px 30px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

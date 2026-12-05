@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Elegance Clothes</title>
+    <link rel="icon" href="Style/Images/Logoo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="Style/cart.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="Style/Images/Logoo.png" alt="ZOVA Luxury Fashion Logo" class="luxury-logo">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="collection.html">Collections</a>
+                <a href="location.html">Location</a>
+                <a href="about.html">About Us</a>
+                
+            </div>
+            <div class="nav-icon">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <i class="fa-regular fa-user user-icon"></i>
+                <a href="cart.html" class="cart-icon-link action">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="cart-hero">
+            <span>Atelier Checkout</span>
+            <h1>Your Atelier Cart</h1>
+            <p>Curating your collection. Each piece is crafted with meticulous attention to detail in our emerald-hued studio.</p>
+        </section>
+
+        <section class="cart-section">
+            <div class="cart-left">
+                <div class="cart-toolbar">
+                    <h2>Shopping Bag</h2>
+                    <a href="shop.html"><i class="fa-solid fa-arrow-left"></i> Continue Shopping</a>
+                </div>
+
+                <article class="cart-item">
+                    <div class="item-image">
+                        <img src="Clothes Store/images/Product 1.png" alt="Emerald Atelier Jacket">
+                    </div>
+
+                    <div class="item-info">
+                        <div>
+                            <h3>Emerald Atelier Jacket</h3>
+                            <p>Limited Edition</p>
+                            <span>Size: M</span>
+                            <span>Material: Cotton</span>
+                        </div>
+
+                        <div class="quantity">
+                            <button type="button" aria-label="Decrease quantity">-</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+
+                    <div class="item-price">
+                        <p>$850</p>
+                        <button type="button">Remove</button>
+                    </div>
+                </article>
+
+                <article class="cart-item">
+                    <div class="item-image">
+                        <img src="Clothes Store/images/Product 2.png" alt="Midnight Tailored Blazer">
+                    </div>
+
+                    <div class="item-info">
+                        <div>
+                            <h3>Midnight Tailored Blazer</h3>
+                            <p>Limited Edition</p>
+                            <span>Size: L</span>
+                            <span>Material: Wool</span>
+                        </div>
+
+                        <div class="quantity">
+                            <button type="button" aria-label="Decrease quantity">-</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+
+                    <div class="item-price">
+                        <p>$1200</p>
+                        <button type="button">Remove</button>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="summary-card">
+                <span>Order Details</span>
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <p>Subtotal</p>
+                    <p>$2050</p>
+                </div>
+
+                <div class="summary-row">
+                    <p>Shipping</p>
+                    <p>$50</p>
+                </div>
+
+                <div class="summary-row">
+                    <p>Taxes</p>
+                    <p>$100</p>
+                </div>
+
+                <div class="summary-total">
+                    <p>Total</p>
+                    <p>$2200</p>
+                </div>
+
+                <form class="promo">
+                    <input type="text" placeholder="Promo code">
+                    <button type="submit">Apply</button>
+                </form>
+
+                <button class="checkout" type="button">Proceed to Checkout</button>
+            </aside>
+        </section>
+
+        <section class="recommendations">
+            <div class="section-heading">
+                <span>Selected For You</span>
+                <h2>You May Also Like</h2>
+            </div>
+
+            <div class="product-suggestions">
+                <article class="product-card">
+                    <img src="Clothes Store/images/Product 3.png" alt="Emerald essence">
+                    <h3>Emerald Essence</h3>
+                    <p>$450</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="Clothes Store/images/Product 4.jpg" alt="Emerald evening dress">
+                    <h3>Emerald Evening Dress</h3>
+                    <p>$600</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="Clothes Store/images/Product 5.png" alt="Savile Row loafer">
+                    <h3>Savile Row Loafer</h3>
+                    <p>$680</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="Clothes Store/images/Product 6.png" alt="Abstract bloom scarf">
+                    <h3>Abstract Bloom Scarf</h3>
+                    <p>$800</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+<footer class="luxury-footer">
+    <div class="container">
+        <div class="row g-5 justify-content-between mb-5">
+            
+            <div class="col-md-3">
+                <div class="footer-brand-wrapper mb-4">
+                    <img src="Style/Images/Logoo.png" alt="ZOVA Logo" class="footer-logo">
+                </div>
+                <h4 class="footer-title">Brand Mission</h4>
+                <p class="footer-text text-muted">
+                    Creating timeless, modern, and elegant luxury fashion pieces tailored for everyone who appreciates sophisticated design and premium quality.
+                </p>
+                <a href="about.html" class="footer-link-underline">Learn more</a>
+            </div>
+
+            <div class="col-md-2">
+                <h4 class="footer-title">Quick links</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="collection.html">Collections</a></li>
+                    <li><a href="location.html">Location</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="about.html#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact-list">
+                    <li>+20 10030022-ZOVA</li>
+                    <li>+20 10020033-ZOVA</li>
+                    <li class="mt-3"><a href="mailto:info@zova-fashion.com">www.zova-fashion.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h4 class="footer-title">Social</h4>
+                <div class="footer-social-icons">
+                    <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/yournumber" class="social-icon" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center py-3">
+            <p class="copyright-text mb-2 mb-md-0">
+                Copyright © 2026 ZOVA Reserved. All Rights Reserved.
+            </p>
+            <a href="#" class="badge-premium">Exclusive License</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

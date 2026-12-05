@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --emerald:#0B3D2E;
+    --emerald-dark:#062d23;
+    --gold:#D4AF37;
+    --white:#FFFFF0;
+    --dark:#111111;
+    --gray: #f4f4f2;
+    --text:#666666;
+   --font-heading:'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;  
+  }
+h1, h2, h3, h4{
+  font-family: var(--font-heading); 
+}
+
+p, span, a, button {
+  font-family: var(--font-body);    
+}
+
+header {
+    width: 100%;
+    height: 75vh;
+    margin: auto;
+    background-image: url("../imges/1.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 40px;
+    color:var(--white);
+    background-attachment: fixed;
+
+}
+
+header a {
+    background: var( --emerald-dark);
+    color: var(--white);
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 10px;
+    animation: main 2s ease-in-out;
+    transition: 0.5s;
+}
+
+header a:hover {
+    background-color: rgb(83, 157, 83);
+    transform: scale(1.1);
+}
+
+header h1 {
+    font-size: 50px;
+    letter-spacing: 1px;
+    font-weight: 900;
+    animation: main 3s ease-in-out;
+}
+
+header span {
+    color: var(--gold);
+    animation: main 2s ease-in-out;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: var(--white);
+    font-size: 20px;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    animation: main 2s ease-in-out;
+}
+
+@keyframes main {
+    from {
+        opacity: 0;
+        transform: translatey(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.category {
+    display: flex;
+    width: 90%;
+    margin: auto;
+    padding: 50px;
+    justify-content: space-between;
+    height: 120vh;
+    margin-top: 10px;
+
+
+}
+
+.women {
+    width: 59%;
+    position: relative;
+    overflow: hidden;
+}
+
+.category-right {
+    width: 39%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.men {
+    position: relative;
+    overflow: hidden;
+    height: 65%;
+}
+
+
+.women_img img,
+.men_img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.women_content {
+    position: absolute;
+    bottom: 90px;
+    left: 90px;
+    color:var(--white);
+
+}
+
+.women_content h2 {
+    font-size: 70px;
+}
+
+.men-content h2 {
+    font-size: 36px;
+}
+
+.men-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: var(--white);
+}
+
+.content {
+    height: 25%;
+    background-color:var(--emerald-dark);
+    color: var(--white);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.top-right {
+    margin-right: 50px;
+    margin-bottom: 50px;
+
+}
+
+.paragraf {
+    margin-bottom: 50px;
+}
+
+.women_content span {
+    margin-bottom: 20px;
+}
+
+.icon-btn {
+    color: var(--gold);
+    margin-top: 20px;
+    transition: 0.5s;
+    margin-left: 400px;
+}
+
+.content.icon-btn {
+    transform: scale(1.1);
+}
+
+.women,
+.men,
+.content {
+    transition: 0.5s;
+}
+
+.women:hover,
+.men:hover {
+    transform: scale(1.02);
+}
+
+.big-card {
+    background-image: url(../imges/summer\ edit.png);
+    background-position: center;
+    background-size: cover;
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.small-card {
+    background-color: rgb(255, 255, 255, 0.75);
+    width: 60%;
+    height: 60%;
+    border-radius: 10px;
+    padding: 50px 40px;
+    text-align: center;
+    box-shadow: 0 4px 30px rgb(0, 0, 0, 05);
+
+}
+
+.card-subtitle {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+
+}
+
+.card-title {
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-size: 50px;
+
+
+}
+
+.card-text {
+    margin-bottom: 16px;
+    font-size: 20px;
+    display: inline-block;
+
+
+}
+
+.card-button {
+    background: var(--emerald-dark);
+    color: var(--white);
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 10px;
+    animation: main 2s ease-in-out;
+    transition: 0.5s;
+    display: inline-block;
+
+}
+.card-button:hover{
+    background-color: rgb(83, 157, 83);
+    transform: scale(1.1);
+}
+
+.summer-header {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    align-items: center;
+    color: var(--dark);
+}
+.right-header{
+    margin-top: 10px;
+}
+
+.summer-header span{
+text-decoration: underline;
+color: rgb(236, 203, 20);
+}
+.summer-collection {
+    display: flex;
+    background-color: var(--emerald);
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    color: var(--white);
+}
+
+.item {
+    width: 100%;
+    overflow: hidden;
+}
+
+.item h2 {
+    margin-top: 5px;
+}
+
+.item img {
+    width: 100%;
+    height: 350px;
+
+}
+
+
+
+.simple-bar {
+    width: 100%;
+    background-color :#0c1c07;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.simple-bar span {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.journal {
+    width: 90%;
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.journal-img {
+    width: 45%;
+}
+
+.journal-img img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.journal-content {
+    width: 45%;
+}
+
+.journal-content h2 {
+    font-size: 42px;
+    font-weight: 400;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.journal-content p {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 30px;
+}
+
+.read-btn {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #111111;
+    text-decoration: none;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
